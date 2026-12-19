@@ -332,7 +332,7 @@ Prescription OCR → clinical & policy rules → approve / reject / flag, biling
 <a href="https://mahmoud-abdelhamid-ai.github.io/">
   <img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" height="38"/>
 </a>
-<a href="https://linkedin.com/in/mahmoud-abdulhamid-052244230">
+<a href="https://www.linkedin.com/in/mahmoudabdelhamidai/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="38"/>
 </a>
 <a href="mailto:mahmoudabdulhamid22@gmail.com">

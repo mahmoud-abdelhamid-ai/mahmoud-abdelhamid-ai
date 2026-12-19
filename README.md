@@ -1,16 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-light.svg" />
-  <img alt="Mahmoud Abdelhamid — AI engineer, production RAG and multi-agent systems" src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/hero-light.svg" />
+  <img alt="Mahmoud Abdelhamid — AI engineer, production RAG and multi-agent systems" src="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/hero-dark.svg" width="100%" />
 </picture>
 
 <table align="center" width="100%">
 <tr>
 <td align="center" width="33%">
-<a href="https://0xuser100.github.io/"><img src="https://img.shields.io/badge/See%20my%20work-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" height="40"/></a>
+<a href="https://mahmoud-abdelhamid-ai.github.io/"><img src="https://img.shields.io/badge/See%20my%20work-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" height="40"/></a>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/0Xuser100/0Xuser100/raw/refs/heads/main/Mahmoud_Abdelhamid_CV.pdf"><img src="https://img.shields.io/badge/Download%20my%20CV-0A66C2?style=for-the-badge&logo=readdotcv&logoColor=white" height="40"/></a>
+<a href="https://github.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/raw/refs/heads/main/Mahmoud_Abdelhamid_CV.pdf"><img src="https://img.shields.io/badge/Download%20my%20CV-0A66C2?style=for-the-badge&logo=readdotcv&logoColor=white" height="40"/></a>
 </td>
 <td align="center" width="33%">
 <a href="mailto:mahmoudabdulhamid22@gmail.com"><img src="https://img.shields.io/badge/Start%20a%20project-0B0F14?style=for-the-badge&logo=maildotru&logoColor=00D4FF&labelColor=0B0F14" height="40"/></a>
@@ -20,8 +20,8 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=0Xuser100&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/0Xuser100?color=00D4FF&style=for-the-badge&logo=github&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=mahmoud-abdelhamid-ai&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/mahmoud-abdelhamid-ai?color=00D4FF&style=for-the-badge&logo=github&label=FOLLOWERS)
 
 </div>
 
@@ -30,9 +30,9 @@
 ## 👨‍💻 Who Am I?
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-light.svg" />
-  <img alt="whoami --json: Mahmoud Abdelhamid, AI Engineer at ThinkTech in Egypt. Builds production RAG, multi-agent backends, LLM evaluation, fine-tuning and serving. Now shipping SaudiLendGateAI, MCP-Borsa, Baseera, and civil-code-llm (in progress)." src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/whoami-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/whoami-light.svg" />
+  <img alt="whoami --json: Mahmoud Abdelhamid, AI Engineer at ThinkTech in Egypt. Builds production RAG, multi-agent backends, LLM evaluation, fine-tuning and serving. Now shipping SaudiLendGateAI, MCP-Borsa, Baseera, and civil-code-llm (in progress)." src="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/main/assets/whoami-dark.svg" width="100%" />
 </picture>
 
 ---
@@ -80,7 +80,7 @@ Plus AI courses on Udemy & Udacity.
 <tr>
 <td width="50%" valign="top">
 
-#### [🧪 civil-code-llm](https://github.com/0Xuser100/civil-code-llm) `in progress`
+#### [🧪 civil-code-llm](https://github.com/mahmoud-abdelhamid-ai/civil-code-llm) `in progress`
 Fine-tune → serve → agent: QLoRA on Qwen2.5-3B to fix the RAG baseline's citation and abstention errors, served with its base model on one vLLM server, wrapped in a planner + specialist tool-calling agent. Leak-free eval and serving benchmarks.
 
 ![TRL](https://img.shields.io/badge/TRL_+_QLoRA-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
@@ -91,7 +91,7 @@ Fine-tune → serve → agent: QLoRA on Qwen2.5-3B to fix the RAG baseline's cit
 </td>
 <td width="50%" valign="top">
 
-#### [⚖️ Egyptian Civil Code RAG](https://github.com/0Xuser100/egyptian-civil-code-rag)
+#### [⚖️ Egyptian Civil Code RAG](https://github.com/mahmoud-abdelhamid-ai/egyptian-civil-code-rag)
 Bilingual legal QA over 1,093 articles extracted from the source PDF. BGE-M3 + FAISS retrieval (Recall@5 100%, MRR 0.975), DVC pipeline, Langfuse + MLflow tracing, RAGAS evaluation, Dockerised FastAPI.
 
 ![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
@@ -104,7 +104,7 @@ Bilingual legal QA over 1,093 articles extracted from the source PDF. BGE-M3 + F
 <tr>
 <td width="50%" valign="top">
 
-#### [🧠 OrionIntel](https://github.com/0Xuser100/OrionIntel)
+#### [🧠 OrionIntel](https://github.com/mahmoud-abdelhamid-ai/OrionIntel)
 RAG platform for company files, finance reports and books — Celery + RabbitMQ ingestion workers with an idempotency ledger, pluggable OpenAI/Cohere and pgvector/Qdrant providers, Prometheus + Grafana monitoring.
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -115,7 +115,7 @@ RAG platform for company files, finance reports and books — Celery + RabbitMQ 
 </td>
 <td width="50%" valign="top">
 
-#### [⏳ Temporal AI Agent](https://github.com/0Xuser100/Temporal-ai-agent)
+#### [⏳ Temporal AI Agent](https://github.com/mahmoud-abdelhamid-ai/Temporal-ai-agent)
 Durable contract-review pipeline on Temporal — parent workflow fans out a child per S3 PDF, synthesizes a risk report, then pauses for human approval via Signals, Queries & Updates.
 
 ![Temporal](https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white)
@@ -128,7 +128,7 @@ Durable contract-review pipeline on Temporal — parent workflow fans out a chil
 <tr>
 <td width="50%" valign="top">
 
-#### [💬 Telegram Data Analyst Agent](https://github.com/0Xuser100/telegram-data-analyst-agent)
+#### [💬 Telegram Data Analyst Agent](https://github.com/mahmoud-abdelhamid-ai/telegram-data-analyst-agent)
 Send it a CSV. It writes its own Python, runs it, charts the result and sends back a summary — asking you before every file write and shell command. Built on Deep Agents, 554 tests.
 
 ![Deep Agents](https://img.shields.io/badge/Deep_Agents-1C3C3C?style=flat-square)
@@ -139,7 +139,7 @@ Send it a CSV. It writes its own Python, runs it, charts the result and sends ba
 </td>
 <td width="50%" valign="top">
 
-#### [🎌 AnimeGPT-LLMOps](https://github.com/0Xuser100/AnimeGPT-LLMOps)
+#### [🎌 AnimeGPT-LLMOps](https://github.com/mahmoud-abdelhamid-ai/AnimeGPT-LLMOps)
 RAG recommender shipped the full LLMOps way — Docker + Kubernetes deployment, Langfuse tracing and Grafana Cloud monitoring.
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
@@ -152,7 +152,7 @@ RAG recommender shipped the full LLMOps way — Docker + Kubernetes deployment, 
 <tr>
 <td width="50%" valign="top">
 
-#### [🏥 Medical RAG Chatbot](https://github.com/0Xuser100/medical-rag-chatbot)
+#### [🏥 Medical RAG Chatbot](https://github.com/mahmoud-abdelhamid-ai/medical-rag-chatbot)
 Clinical Q&A assistant with FAISS retrieval, conversational memory and end-to-end Langfuse telemetry.
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -165,7 +165,7 @@ Clinical Q&A assistant with FAISS retrieval, conversational memory and end-to-en
 </table>
 
 <div align="center">
-<a href="https://github.com/0Xuser100?tab=repositories">
+<a href="https://github.com/mahmoud-abdelhamid-ai?tab=repositories">
 <img src="https://img.shields.io/badge/Browse%20all%20repositories-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF&labelColor=0D1117" height="34"/>
 </a>
 </div>
@@ -274,25 +274,25 @@ Prescription OCR → clinical & policy rules → approve / reject / flag, biling
 
 <div align="center">
 
-<img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0Xuser100&theme=tokyonight" />
+<img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahmoud-abdelhamid-ai&theme=tokyonight" />
 
 <br/>
 
-<img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0Xuser100&theme=tokyonight" />
-<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0Xuser100&theme=tokyonight" />
-<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0Xuser100&theme=tokyonight" />
+<img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahmoud-abdelhamid-ai&theme=tokyonight" />
+<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mahmoud-abdelhamid-ai&theme=tokyonight" />
+<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahmoud-abdelhamid-ai&theme=tokyonight" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=0Xuser100&theme=tokyonight&hide_border=true&ring=00D4FF&fire=FF6B6B&currStreakLabel=00D4FF&background=0D1117&sideLabels=7FDBFF" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=mahmoud-abdelhamid-ai&theme=tokyonight&hide_border=true&ring=00D4FF&fire=FF6B6B&currStreakLabel=00D4FF&background=0D1117&sideLabels=7FDBFF" />
 
 <br/><br/>
 
-<img width="90%" src="https://ghchart.rshah.org/00D4FF/0Xuser100" alt="0Xuser100 contribution chart" />
+<img width="90%" src="https://ghchart.rshah.org/00D4FF/mahmoud-abdelhamid-ai" alt="mahmoud-abdelhamid-ai contribution chart" />
 
 <br/><br/>
 
-<img src="https://github-trophies.vercel.app/?username=0Xuser100&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10&title_color=00D4FF" />
+<img src="https://github-trophies.vercel.app/?username=mahmoud-abdelhamid-ai&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10&title_color=00D4FF" />
 
 </div>
 
@@ -302,9 +302,9 @@ Prescription OCR → clinical & policy rules → approve / reject / flag, biling
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/mahmoud-abdelhamid-ai/mahmoud-abdelhamid-ai/output/github-snake-dark.svg" />
 </picture>
 </div>
 
@@ -329,7 +329,7 @@ Prescription OCR → clinical & policy rules → approve / reject / flag, biling
 
 <div align="center">
 
-<a href="https://0xuser100.github.io/">
+<a href="https://mahmoud-abdelhamid-ai.github.io/">
   <img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" height="38"/>
 </a>
 <a href="https://linkedin.com/in/mahmoud-abdulhamid-052244230">

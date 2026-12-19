@@ -111,7 +111,7 @@ def build(t):
         out.append(f'<circle cx="{TERM_X + 24 + i * 20}" cy="21.5" r="6" fill="{color}"/>')
     out.append(
         f'<text x="{TERM_X + TERM_W / 2}" y="26" text-anchor="middle" font-family="{MONO}" font-size="13" '
-        f'fill="{t["muted"]}">mahmoud@0xuser100: ~</text>'
+        f'fill="{t["muted"]}">mahmoud@mahmoud-abdelhamid-ai: ~</text>'
     )
 
     x, y = TERM_X + 28, 78

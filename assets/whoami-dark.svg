@@ -15,7 +15,7 @@
 <circle cx="24" cy="21.5" r="6" fill="#FF5F57"/>
 <circle cx="44" cy="21.5" r="6" fill="#FEBC2E"/>
 <circle cx="64" cy="21.5" r="6" fill="#28C840"/>
-<text x="372.0" y="26" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#7D8FA3">mahmoud@0xuser100: ~</text>
+<text x="372.0" y="26" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#7D8FA3">mahmoud@mahmoud-abdelhamid-ai: ~</text>
 <text class="ln" style="animation-delay:0.25s" x="28" y="78" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve"><tspan fill="#FF7A5C">$ </tspan><tspan fill="#E6EDF3">whoami --json</tspan></text>
 <text class="ln" style="animation-delay:0.36s" x="28" y="103" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve"><tspan fill="#5D6F82">{</tspan></text>
 <text class="ln" style="animation-delay:0.47s" x="28" y="128" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#00D4FF">"name"</tspan><tspan fill="#5D6F82">: </tspan><tspan fill="#5D6F82">        </tspan><tspan fill="#A5E3A0">"Mahmoud Abdelhamid"</tspan><tspan fill="#5D6F82">,</tspan></text>
